@@ -2,7 +2,7 @@
 
 ![Polterbytes banner](banner.png)
 
-Independent software & tools — robotics, Rust and hobby projects. See what else I’m building at [polterbytes-dev.vercel.app](https://polterbytes-dev.vercel.app).
+Independent software & tools — robotics, Rust and hobby projects. See what else I’m building at [polterbytes.dev](https://polterbytes.dev).
 
 ## Projects
 
